@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 <h2 align="center">Awesome Prompt Engineering 🧙‍♂️ </h2>
 
 <p align="center">
